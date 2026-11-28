@@ -54,3 +54,7 @@ Import `blockChain.postman_collection.json`
 --data-raw '{
     "accountPrivateKey":"fd4eef6dec5575cc78f3f14d4b749094f8b88ad7883caaa8d1d24e9a01e3732d"
 }'`
+
+## License
+
+[MIT](LICENSE)
